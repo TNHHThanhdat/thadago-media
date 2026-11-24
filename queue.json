@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T16:55:00+01:00",
+  "updated_at": "2026-11-24T23:15:00+01:00",
   "note": "Hang cho dang tu dong cho Make. Do AI Thadago ghi. Chi bai da duoc anh Hieu duyet thiet ke.",
   "posts": [
     {
@@ -15,6 +15,40 @@
         "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1109-fb_5.jpg"
       ],
       "image_count": 5
+    },
+    {
+      "id": "p1124-ig",
+      "channel": "Instagram",
+      "publish_at": "2026-11-25T19:30:00+07:00",
+      "caption": "Sau bữa tối, cả nhà có thể cùng đi bộ chậm mười lăm phút quanh khu nhà. Bạn hãy cất điện thoại vào túi và trò chuyện cùng nhau.\n\n#Thadago #CuocSongTronVen #GiaDinh #ThoiGianChoNhau",
+      "images": [
+        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1124-ig_1.jpg"
+      ],
+      "image_count": 1
+    },
+    {
+      "id": "p1126-fb",
+      "channel": "Facebook",
+      "publish_at": "2026-11-26T11:30:00+07:00",
+      "caption": "Trước khi đóng cửa mỗi tối, bạn có dành 10 phút để nhìn lại một ngày không?\n\nMột buổi tổng kết ngắn giúp ngày mai bắt đầu rõ ràng hơn. Bạn chỉ cần trả lời 3 câu hỏi:\n\n1. Hôm nay cửa hàng đã bán gì và nhận những đơn nào?\n2. Việc gì còn dở và cần làm tiếp vào ngày mai?\n3. Khách nào cần được gọi lại?\n\nBạn hãy ghi câu trả lời vào một chỗ chung. Đó có thể là sổ tay, bảng tính hoặc phần mềm mà cả nhóm cùng xem được.\n\nSáng hôm sau, mọi người mở ghi chép ra và biết ngay việc nào cần làm trước. Cuối tuần, bạn có thể đọc lại các ghi chép để thấy việc nào hay bị dở dang.\n\nThadago — Công nghệ cho cuộc sống trọn vẹn.\n\n#Thadago #VanHanhGon #DoanhNghiepNho #CuaHangNho",
+      "images": [
+        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1126-fb_1.jpg",
+        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1126-fb_2.jpg",
+        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1126-fb_3.jpg",
+        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1126-fb_4.jpg",
+        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1126-fb_5.jpg"
+      ],
+      "image_count": 5
+    },
+    {
+      "id": "p1127-ig",
+      "channel": "Instagram",
+      "publish_at": "2026-11-27T19:30:00+07:00",
+      "caption": "Cuối năm, bạn hãy viết tay vài dòng cảm ơn cho một người thân. Một tấm thiệp nhỏ có thể nói điều mà tin nhắn khó nói hết.\n\n#Thadago #CuocSongTronVen #BietOn #ThiepVietTay",
+      "images": [
+        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1127-ig_1.jpg"
+      ],
+      "image_count": 1
     }
   ]
 }
