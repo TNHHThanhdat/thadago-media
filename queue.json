@@ -1,21 +1,7 @@
 {
-  "updated_at": "2026-11-24T23:15:00+01:00",
+  "updated_at": "2026-11-26T07:55:00+01:00",
   "note": "Hang cho dang tu dong cho Make. Do AI Thadago ghi. Chi bai da duoc anh Hieu duyet thiet ke.",
   "posts": [
-    {
-      "id": "p1109-fb",
-      "channel": "Facebook",
-      "publish_at": "2026-11-23T11:30:00+07:00",
-      "caption": "Nhà nước đang hỗ trợ doanh nghiệp nhỏ và vừa chuyển đổi số. Đây là 3 điều chủ doanh nghiệp nên biết.\n\nThứ nhất, mục tiêu rất lớn. Theo Quyết định 433/QĐ-TTg ngày 16/3/2026, Nhà nước đặt mục tiêu hỗ trợ ít nhất 500.000 doanh nghiệp nhỏ và vừa đến năm 2030.\n\nThứ hai, đề án có mục tiêu riêng về công nghệ số và AI. Trong số đó, ít nhất 300.000 doanh nghiệp sẽ ứng dụng giải pháp số, nền tảng số hoặc trí tuệ nhân tạo.\n\nThứ ba, đề án có nội dung hỗ trợ tư vấn chuyển đổi số. Một số địa phương đã ban hành kế hoạch triển khai riêng.\n\nVậy nên bắt đầu từ đâu? Bạn hãy chọn một việc nhỏ đang làm bằng tay mỗi ngày, ví dụ ghi đơn hàng hoặc xếp lịch hẹn.\n\nBạn hãy đo thời gian làm việc đó trong một tuần. Sau đó, bạn thử một công cụ số cho riêng việc này và so sánh.\n\nBạn hãy theo dõi thông báo của cơ quan nhà nước tại địa phương để biết thông tin hỗ trợ.\n\nThadago — Công nghệ cho cuộc sống trọn vẹn.\n\n#Thadago #ChuyenDoiSo #DoanhNghiepNho #AIChoDoanhNghiep",
-      "images": [
-        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1109-fb_1.jpg",
-        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1109-fb_2.jpg",
-        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1109-fb_3.jpg",
-        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1109-fb_4.jpg",
-        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1109-fb_5.jpg"
-      ],
-      "image_count": 5
-    },
     {
       "id": "p1124-ig",
       "channel": "Instagram",
