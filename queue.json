@@ -1,17 +1,7 @@
 {
-  "updated_at": "2026-11-29T07:55:00+01:00",
+  "updated_at": "2026-11-30T07:55:00+01:00",
   "note": "Hang cho dang tu dong cho Make. Do AI Thadago ghi. Chi bai da duoc anh Hieu duyet thiet ke.",
   "posts": [
-    {
-      "id": "p1127-ig",
-      "channel": "Instagram",
-      "publish_at": "2026-11-27T19:30:00+07:00",
-      "caption": "Cuối năm, bạn hãy viết tay vài dòng cảm ơn cho một người thân. Một tấm thiệp nhỏ có thể nói điều mà tin nhắn khó nói hết.\n\n#Thadago #CuocSongTronVen #BietOn #ThiepVietTay",
-      "images": [
-        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1127-ig_1.jpg"
-      ],
-      "image_count": 1
-    },
     {
       "id": "p1130-fb",
       "channel": "Facebook",
