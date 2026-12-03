@@ -1,21 +1,7 @@
 {
-  "updated_at": "2026-11-30T07:55:00+01:00",
+  "updated_at": "2026-12-03T07:55:00+01:00",
   "note": "Hang cho dang tu dong cho Make. Do AI Thadago ghi. Chi bai da duoc anh Hieu duyet thiet ke.",
   "posts": [
-    {
-      "id": "p1130-fb",
-      "channel": "Facebook",
-      "publish_at": "2026-11-30T11:30:00+07:00",
-      "caption": "Mùa lễ cuối năm sắp đến. Kho hàng của cửa hàng bạn đã sẵn sàng chưa?\n\nKhi khách đông, cửa hàng dễ thiếu hàng hoặc mất thời gian tìm hàng. Bạn có thể kiểm kho trước mùa lễ với 4 bước:\n\n1. Xem lại những mặt hàng bán chạy trong mùa lễ năm trước.\n2. Đếm nhanh số lượng các mặt hàng chính đang có.\n3. Ghi lại những mặt hàng sắp hết và đặt thêm sớm.\n4. Xếp hàng mùa lễ ra chỗ dễ thấy, dễ lấy.\n\nBạn hãy ghi kết quả vào một chỗ chung để cả nhóm cùng xem. Nếu bạn kinh doanh ở Đức, đây là bước chuẩn bị cho Weihnachtsgeschäft, tức mùa bán hàng cuối năm.\n\nThadago — Công nghệ cho cuộc sống trọn vẹn.\n\n#Thadago #VanHanhGon #CuaHangNho #KiemKho",
-      "images": [
-        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1130-fb_1.jpg",
-        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1130-fb_2.jpg",
-        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1130-fb_3.jpg",
-        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1130-fb_4.jpg",
-        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1130-fb_5.jpg"
-      ],
-      "image_count": 5
-    },
     {
       "id": "p1201-ig",
       "channel": "Instagram",
