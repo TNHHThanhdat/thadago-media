@@ -1,31 +1,7 @@
 {
-  "updated_at": "2026-12-03T07:55:00+01:00",
+  "updated_at": "2026-12-06T07:55:00+01:00",
   "note": "Hang cho dang tu dong cho Make. Do AI Thadago ghi. Chi bai da duoc anh Hieu duyet thiet ke.",
   "posts": [
-    {
-      "id": "p1201-ig",
-      "channel": "Instagram",
-      "publish_at": "2026-12-01T19:30:00+07:00",
-      "caption": "Bạn hãy thử trồng một chậu rau thơm nhỏ bên cửa sổ bếp. Mỗi tối, bạn hái vài lá cho bữa ăn và biết rõ rau từ đâu đến.\n\n#Thadago #CuocSongTronVen #RauNhaTrong #BepNha",
-      "images": [
-        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1201-ig_1.jpg"
-      ],
-      "image_count": 1
-    },
-    {
-      "id": "p1203-fb",
-      "channel": "Facebook",
-      "publish_at": "2026-12-03T11:30:00+07:00",
-      "caption": "Mùa lễ cuối năm, khách thường hỏi: \"Cửa hàng có mở cửa ngày lễ không?\"\n\nNếu website đã có câu trả lời, khách không cần gọi điện hay nhắn tin để hỏi. Trước mùa lễ, bạn hãy kiểm tra 4 chỗ trên website:\n\n1. Giờ mở cửa trong những ngày lễ.\n2. Những ngày cửa hàng nghỉ cuối năm.\n3. Cách đặt hàng hoặc đặt bàn qua website hoặc email.\n4. Một thông báo ngắn ở đầu trang về lịch mùa lễ.\n\nBạn hãy cập nhật cùng lúc trên website và trang mạng xã hội. Như vậy, thông tin ở mọi nơi sẽ khớp nhau.\n\nThadago thiết kế website cho doanh nghiệp nhỏ.\n\nThadago — Công nghệ cho cuộc sống trọn vẹn.\n\n#Thadago #ThietKeWebsite #DoanhNghiepNho #MuaLe",
-      "images": [
-        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1203-fb_1.jpg",
-        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1203-fb_2.jpg",
-        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1203-fb_3.jpg",
-        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1203-fb_4.jpg",
-        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1203-fb_5.jpg"
-      ],
-      "image_count": 5
-    },
     {
       "id": "p1204-ig",
       "channel": "Instagram",
