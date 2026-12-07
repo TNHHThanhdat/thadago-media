@@ -1,16 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:55:00+01:00",
+  "updated_at": "2026-12-07T16:53:00+01:00",
   "note": "Hang cho dang tu dong cho Make. Do AI Thadago ghi. Chi bai da duoc anh Hieu duyet thiet ke.",
-  "posts": [
-    {
-      "id": "p1204-ig",
-      "channel": "Instagram",
-      "publish_at": "2026-12-04T19:30:00+07:00",
-      "caption": "Tối cuối tuần, cả nhà có thể cùng trang trí một góc nhỏ để đón tháng cuối năm. Một dây đèn, vài cành lá và một tấm ảnh gia đình là đủ để góc nhà thêm ấm áp.\n\n#Thadago #CuocSongTronVen #GocNhaAm #CuoiNam",
-      "images": [
-        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1204-ig_1.jpg"
-      ],
-      "image_count": 1
-    }
-  ]
+  "posts": []
 }
