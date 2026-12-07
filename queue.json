@@ -1,5 +1,53 @@
 {
-  "updated_at": "2026-12-07T16:53:00+01:00",
+  "updated_at": "2026-12-07T22:00:00+01:00",
   "note": "Hang cho dang tu dong cho Make. Do AI Thadago ghi. Chi bai da duoc anh Hieu duyet thiet ke.",
-  "posts": []
+  "posts": [
+    {
+      "id": "p1208-ig",
+      "channel": "Instagram",
+      "publish_at": "2026-12-08T19:30:00+07:00",
+      "caption": "Khi chọn quà cuối năm cho người thân, bạn hãy dành vài giây đọc nhãn trên hộp quà. Khi biết món quà đến từ đâu, bạn sẽ an tâm hơn khi tặng.\n\n#Thadago #CuocSongTronVen #QuaCuoiNam #NguonGoc",
+      "images": [
+        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1208-ig_1.jpg"
+      ],
+      "image_count": 1
+    },
+    {
+      "id": "p1210-fb",
+      "channel": "Facebook",
+      "publish_at": "2026-12-10T11:30:00+07:00",
+      "caption": "Một năm sắp qua. Bạn đã cảm ơn những khách hàng luôn ủng hộ cửa hàng chưa?\n\nLời cảm ơn không cần tốn kém. Bạn có thể bắt đầu với 3 cách đơn giản:\n\n1. Đặt một lời cảm ơn ngắn ở đầu trang website hoặc trang mạng xã hội.\n2. Gửi email cảm ơn cho khách quen, kèm lịch mở cửa mùa lễ. Bạn chỉ gửi email cho khách đã đồng ý nhận tin từ cửa hàng.\n3. Viết tay một câu cảm ơn và đặt vào đơn hàng cuối năm.\n\nMột lời cảm ơn chân thành giúp khách nhớ đến cửa hàng. Khách cũng có thêm lý do để quay lại vào năm mới.\n\nThadago thiết kế website cho doanh nghiệp nhỏ.\n\nThadago — Công nghệ cho cuộc sống trọn vẹn.\n\n#Thadago #DoanhNghiepNho #CuaHangNho #KhachHangThanThiet",
+      "images": [
+        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1210-fb_1.jpg",
+        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1210-fb_2.jpg",
+        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1210-fb_3.jpg",
+        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1210-fb_4.jpg"
+      ],
+      "image_count": 4
+    },
+    {
+      "id": "p1211-ig",
+      "channel": "Instagram",
+      "publish_at": "2026-12-11T19:30:00+07:00",
+      "caption": "Một buổi tối cuối năm, mỗi người trong nhà hãy viết ra 3 điều đáng nhớ của năm. Sau đó, cả nhà cùng đọc cho nhau nghe.\n\n#Thadago #CuocSongTronVen #KyNiemGiaDinh #CuoiNam",
+      "images": [
+        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1211-ig_1.jpg"
+      ],
+      "image_count": 1
+    },
+    {
+      "id": "p1207-fb",
+      "channel": "Facebook",
+      "publish_at": "2026-12-16T11:30:00+07:00",
+      "caption": "Năm cũ sắp khép lại. Dữ liệu của cửa hàng bạn đã được sao lưu cẩn thận chưa?\n\nSao lưu hằng tuần là một thói quen tốt. Cuối năm là lúc kiểm tra lại toàn bộ. Bạn có thể làm 4 việc sau:\n\n1. Mở thử một bản sao lưu để xem bản đó có dùng được không.\n2. Gom các file quan trọng của năm vào một thư mục có tên rõ ràng.\n3. Kiểm tra ai đang có quyền xem dữ liệu. Bạn hãy gỡ quyền của người đã nghỉ việc.\n4. Ghi lại nơi lưu dữ liệu và người phụ trách.\n\nKhi mọi thứ được ghi rõ, cả nhóm biết tìm dữ liệu ở đâu lúc cần. Năm mới sẽ bắt đầu nhẹ nhàng hơn.\n\nThadago — Công nghệ cho cuộc sống trọn vẹn.\n\n#Thadago #VanHanhGon #DoanhNghiepNho #SaoLuuDuLieu",
+      "images": [
+        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1207-fb_1.jpg",
+        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1207-fb_2.jpg",
+        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1207-fb_3.jpg",
+        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1207-fb_4.jpg",
+        "https://raw.githubusercontent.com/TNHHThanhdat/thadago-media/main/media/p1207-fb_5.jpg"
+      ],
+      "image_count": 5
+    }
+  ]
 }
